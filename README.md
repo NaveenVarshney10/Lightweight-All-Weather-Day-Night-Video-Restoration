@@ -8,8 +8,9 @@ Real-world adverse weather — rain, haze, and snow — degrades video quality s
 
 We propose a **Unified All-Weather Day-Night Video Restoration** model capable of restoring videos degraded by rain, haze, and snow, in both day and night conditions.
 
-- **Significant Bit Masking (SBM)** — a parameter-free mechanism that gates attention output to suppress low-luminance, noise-dominated responses while preserving structural detail.
+
 - **Temporal Transformer Block (TTB)** — a lightweight channel-attention mechanism applied to tensor-rearranged temporal tokens, avoiding the cost of optical flow, deformable alignment, or full spatio-temporal attention.
+- **Significant Bit Masking (SBM)** — a parameter-free mechanism that gates attention output to suppress low-luminance, noise-dominated responses while preserving structural detail.
 
 Our model achieves state-of-the-art restoration quality on both day and night conditions using only **1.14M parameters** and **158 GFLOPs** — 2.26x fewer parameters and 1.92x fewer GFLOPs than the best-performing alternative temporal module — making it suitable for real-time and edge deployment.
 
@@ -30,14 +31,16 @@ The `DATASET/` folder contains sample test clips for evaluation, including our p
 
 ## Sample Visualizations
 
-The GIFs below demonstrate the temporal consistency of the synthetically rendered degradations in the proposed dataset — degradation patterns (rain streaks, snow particles, haze density) remain coherent across frames rather than flickering independently frame-to-frame.
+The GIFs below demonstrate the temporal consistency of the synthetically rendered degradations in the proposed dataset. Each GIF shows the **degraded (left)** and **clean background (right)** sequence side-by-side, in perfect sync, so the temporal alignment between them is directly visible.
 
-| Rain | Haze | Snow |
-|:---:|:---:|:---:|
-| ![Rain degraded](assets/rain.gif) | ![Haze degraded](assets/haze_1.gif) | ![Snow degraded](assets/snow.gif) |
-| ![Rain background](assets/norain.gif) | ![Haze background](assets/no_haze_1.gif) | ![Snow background](assets/no_snow.gif) |
+**Rain**
+![Rain vs clean](assets/rain_pair.gif)
 
-*Top row: degraded frames. Bottom row: corresponding clean background sequences.*
+**Haze**
+![Haze vs clean](assets/haze_pair.gif)
+
+**Snow**
+![Snow vs clean](assets/snow_pair.gif)
 
 ## Setup
 
