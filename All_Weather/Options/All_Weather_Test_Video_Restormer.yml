@@ -15,8 +15,8 @@ datasets:
   test_1_Revide:
     name: 1_REVIDE
     type: RainVideoDataset           # Use your custom clip dataset
-    dataroot_gt: D:\NAVEEN\WorkDone\ACM-MM\Real_World\NRAIN_2\Clipwise\gt
-    dataroot_lq: D:\NAVEEN\WorkDone\ACM-MM\Real_World\NRAIN_2\Clipwise\input
+    dataroot_gt: DATASET\TEST\1_REVIDE\gt
+    dataroot_lq: DATASET\TEST\1_REVIDE\input
     io_backend:
       type: disk
     num_frame: 10                    # Include the frames-per-clip parameter
@@ -24,89 +24,89 @@ datasets:
     batch_size_per_gpu: 1
     num_worker_per_gpu: 1 
 
-  # test_2_Rain:
-  #   name: 2_Rain
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\2_Rain\gt
-  #   dataroot_lq: DATASET\TEST\2_Rain\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1 
+  test_2_Rain:
+    name: 2_Rain
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\2_Rain\gt
+    dataroot_lq: DATASET\TEST\2_Rain\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1 
 
-  # test_3_KittiSnow:
-  #   name: 3_KittiSnow
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\3_KittiSnow\gt
-  #   dataroot_lq: DATASET\TEST\3_KittiSnow\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1 
+  test_3_KittiSnow:
+    name: 3_KittiSnow
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\3_KittiSnow\gt
+    dataroot_lq: DATASET\TEST\3_KittiSnow\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1 
 
-  # test_4_NightHaze:
-  #   name: 4_NightHaze
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\4_NightHaze\gt
-  #   dataroot_lq: DATASET\TEST\4_NightHaze\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1 
+  test_4_NightHaze:
+    name: 4_NightHaze
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\4_NightHaze\gt
+    dataroot_lq: DATASET\TEST\4_NightHaze\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1 
 
-  # test_5_NightRain:
-  #   name: 5_NightRain
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\5_NightRain\gt 
-  #   dataroot_lq: DATASET\TEST\5_NightRain\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1   
+  test_5_NightRain:
+    name: 5_NightRain
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\5_NightRain\gt 
+    dataroot_lq: DATASET\TEST\5_NightRain\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1   
 
-  # test_6_NightSnow:
-  #   name: 6_NightSnow
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\6_NightSnow\gt
-  #   dataroot_lq: DATASET\TEST\6_NightSnow\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1 
+  test_6_NightSnow:
+    name: 6_NightSnow
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\6_NightSnow\gt
+    dataroot_lq: DATASET\TEST\6_NightSnow\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1 
 
-  # test_7_RVSD:
-  #   name: 7_RVSD
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\7_RVSD\gt
-  #   dataroot_lq: DATASET\TEST\7_RVSD\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1
+  test_7_RVSD:
+    name: 7_RVSD
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\7_RVSD\gt
+    dataroot_lq: DATASET\TEST\7_RVSD\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1
 
-  # test_8_VRDS:
-  #   name: 8_VRDS
-  #   type: RainVideoDataset           # Use your custom clip dataset
-  #   dataroot_gt: DATASET\TEST\8_VRDS\gt
-  #   dataroot_lq: DATASET\TEST\8_VRDS\input
-  #   io_backend:
-  #     type: disk
-  #   num_frame: 10                    # Include the frames-per-clip parameter
-  #   # Test-time data loader options (optional)
-  #   batch_size_per_gpu: 1
-  #   num_worker_per_gpu: 1   
+  test_8_VRDS:
+    name: 8_VRDS
+    type: RainVideoDataset           # Use your custom clip dataset
+    dataroot_gt: DATASET\TEST\8_VRDS\gt
+    dataroot_lq: DATASET\TEST\8_VRDS\input
+    io_backend:
+      type: disk
+    num_frame: 10                    # Include the frames-per-clip parameter
+    # Test-time data loader options (optional)
+    batch_size_per_gpu: 1
+    num_worker_per_gpu: 1   
 
 
 
