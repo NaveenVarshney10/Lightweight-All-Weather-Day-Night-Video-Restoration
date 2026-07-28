@@ -8,7 +8,6 @@ Real-world adverse weather — rain, haze, and snow — degrades video quality s
 
 We propose a **Unified All-Weather Day-Night Video Restoration** model capable of restoring videos degraded by rain, haze, and snow, in both day and night conditions.
 
-
 - **Temporal Transformer Block (TTB)** — a lightweight channel-attention mechanism applied to tensor-rearranged temporal tokens, avoiding the cost of optical flow, deformable alignment, or full spatio-temporal attention.
 - **Significant Bit Masking (SBM)** — a parameter-free mechanism that gates attention output to suppress low-luminance, noise-dominated responses while preserving structural detail.
 
@@ -31,16 +30,11 @@ The `DATASET/` folder contains sample test clips for evaluation, including our p
 
 ## Sample Visualizations
 
-The GIFs below demonstrate the temporal consistency of the synthetically rendered degradations in the proposed dataset. Each GIF shows the **degraded (left)** and **clean background (right)** sequence side-by-side, in perfect sync, so the temporal alignment between them is directly visible.
+The GIFs below demonstrate the temporal consistency of the synthetically rendered degradations in the proposed dataset. Each column shows the **degraded (top)** and **clean background (bottom)** sequence for that weather type, in perfect sync.
 
-**Rain**
-![Rain vs clean](assets/rain_pair.gif)
-
-**Haze**
-![Haze vs clean](assets/haze_pair.gif)
-
-**Snow**
-![Snow vs clean](assets/snow_pair.gif)
+| Rain | Haze | Snow |
+|:---:|:---:|:---:|
+| ![Rain vs clean](assets/rain_stack.gif) | ![Haze vs clean](assets/haze_stack.gif) | ![Snow vs clean](assets/snow_stack.gif) |
 
 ## Setup
 
@@ -69,7 +63,6 @@ results/Test_Restormer_Clips/visualization
 ## Checkpoint
 
 The pretrained model checkpoint is provided in `Checkpoint/`.
-
 
 ## Note
 
