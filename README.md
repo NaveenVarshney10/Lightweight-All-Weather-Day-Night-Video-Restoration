@@ -41,9 +41,10 @@ The GIFs below demonstrate the temporal consistency of the synthetically rendere
 
 ## Setup
 
-1. Install dependencies:
+1. Create and activate the conda environment:
    ```
-   pip install -r requirements.txt
+   conda env create -f environment.yml
+   conda activate video_restoration
    ```
 2. Build the package:
    ```
@@ -65,7 +66,6 @@ results/Test_Restormer_Clips/visualization
 ## Checkpoint
 
 The pretrained model checkpoint is provided in `Checkpoint/`.
-
 
 
 ## Note
