@@ -28,6 +28,17 @@ The `DATASET/` folder contains sample test clips for evaluation, including our p
 | Night Snow | 20 | 1991 | 10 | 954 | 30 | 2945 |
 | **Total** | **60** | **5723** | **30** | **2885** | **90** | **8608** |
 
+## Sample Visualizations
+
+The GIFs below demonstrate the temporal consistency of the synthetically rendered degradations in the proposed dataset — degradation patterns (rain streaks, snow particles, haze density) remain coherent across frames rather than flickering independently frame-to-frame.
+
+| Rain | Haze | Snow |
+|:---:|:---:|:---:|
+| ![Rain degraded](assets/rain.gif) | ![Haze degraded](assets/haze_1.gif) | ![Snow degraded](assets/snow.gif) |
+| ![Rain background](assets/no_rain.gif) | ![Haze background](assets/no_haze_1.gif) | ![Snow background](assets/no_snow.gif) |
+
+*Top row: degraded frames. Bottom row: corresponding clean background sequences.*
+
 ## Setup
 
 1. Install dependencies:
@@ -93,7 +104,9 @@ The pretrained model checkpoint is provided in `Checkpoint/`.
 | AverNet | 41.34 | 736.70 |
 | **Ours** | **1.14** | **158.00** |
 
+## Citation
 
+If you find this work useful, please consider citing our paper (BibTeX to be updated upon acceptance).
 
 ## Note
 

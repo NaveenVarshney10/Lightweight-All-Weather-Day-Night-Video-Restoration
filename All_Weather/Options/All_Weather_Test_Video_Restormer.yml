@@ -15,8 +15,8 @@ datasets:
   test_1_Revide:
     name: 1_REVIDE
     type: RainVideoDataset           # Use your custom clip dataset
-    dataroot_gt: D:\NAVEEN\Database\Processed_DAY_Database\REVIDE_Test\gt
-    dataroot_lq: D:\NAVEEN\Database\Processed_DAY_Database\REVIDE_Test\hazy
+    dataroot_gt: D:\NAVEEN\WorkDone\ACM-MM\Real_World\NRAIN_2\Clipwise\gt
+    dataroot_lq: D:\NAVEEN\WorkDone\ACM-MM\Real_World\NRAIN_2\Clipwise\input
     io_backend:
       type: disk
     num_frame: 10                    # Include the frames-per-clip parameter
